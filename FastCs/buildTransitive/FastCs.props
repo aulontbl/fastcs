@@ -1,0 +1,25 @@
+﻿<Project>
+    <ItemGroup Condition="'$(MSBuildProjectExtension)' == '.csproj'">
+        <Using Include="System.String" Alias="str" />
+        <Using Include="System.Int32" Alias="i" />
+        <Using Include="System.Boolean" Alias="b" />
+        <Using Include="System.Single" Alias="f" />
+        <Using Include="System.Double" Alias="d" />
+        <Using Include="System.Int64" Alias="l" />
+        <Using Include="System.Decimal" Alias="dec" />
+        <Using Include="System.Char" Alias="ch" />
+        <Using Include="System.Byte" Alias="byt" />
+        <Using Include="System.SByte" Alias="sbyt" />
+        <Using Include="System.Int16" Alias="sh" />
+        <Using Include="System.UInt16" Alias="ush" />
+        <Using Include="System.UInt32" Alias="ui" />
+        <Using Include="System.UInt64" Alias="ul" />
+        <Using Include="System.Object" Alias="obj" />
+        <Using Include="System.DateTime" Alias="dt" />
+        <Using Include="System.TimeSpan" Alias="ts" />
+        <Using Include="System.Guid" Alias="gid" />
+        <Using Include="System.Exception" Alias="ex" />
+        <Using Include="System.Text.StringBuilder" Alias="sb" />
+        <Using Include="FastCs.Shortcuts" Static="True" />
+    </ItemGroup>
+</Project>
